@@ -1,6 +1,4 @@
-# Progress Notes
 _We store our progress in our mini lisp project here._
-
 ## Summary
  - Tokenization
  - Parsing
