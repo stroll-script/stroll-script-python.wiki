@@ -1,9 +1,13 @@
 # Very soon(in 2 weeks?!)
-
+ - Structured source file(split it into multiple py files)
+ - Function feature
+ - stdlib
 # Someday soon(in 2 months?)
-
+ - working REPL system
+ - code cleanup
 # Someday...(Undefined)
-
+ - Error messages that dont suck...
 # Laaaater(3 months and up...)
 
 # Probably NEVER
+ - Turn the evaluation system INTO A VM STACK MACHINE
