@@ -19,3 +19,4 @@ _We store our progress in our mini lisp project here._
  - index: keyword to be able to delete, edit, grab the content in the given index
  - append: keyword to make adding content to the array like a stack easier
  - **Basic Lisp keywords and features complete**
+ - fn: funtion definition made
