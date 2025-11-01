@@ -1,6 +1,6 @@
 # Very soon(in 2 weeks?!)
- - Structured source file(split it into multiple py files)
- - Function feature
+ - Structured source file(split it into multiple py files) DONE
+ - Function feature HALFDONE
  - stdlib
 # Someday soon(in 2 months?)
  - working REPL system
