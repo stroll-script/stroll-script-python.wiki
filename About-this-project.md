@@ -8,7 +8,7 @@ This whole thing is made with vanilla python, the purest of all the one and only
 This project was started on 1/10/2025 in Spain! It was made for my final reckoning in making a programming language.
 
 # Who is this
-The kid behind this small work is a kid bored from math work sheets and chess but is still passionate to code, the people behind this is everyone who contributed all worth noting!
+The kid behind this small work is a kid bored from math work sheets and chess but is still passionate to code.
 
 # where do we go for
-We should go for the ease of joining in the contribution, the simple code, most pure python code, and good documentation and clean repo. All this should be that the water is blue?
+We should go for the ease of joining in the contribution, the simple code, most pure python code, and good documentation and clean repo.
